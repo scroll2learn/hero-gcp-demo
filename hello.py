@@ -1,1 +1,1 @@
-print("Welcome to GCP")
+print("Welcome to GCP Training")
