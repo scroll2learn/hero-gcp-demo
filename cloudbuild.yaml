@@ -1,7 +1,7 @@
 steps:
   - name: 'python:3.12'
     entrypoint: 'python'
-    args: ['python3', 'hello.py']
+    args: ['hello.py']
 
 options:
   logging: CLOUD_LOGGING_ONLY
